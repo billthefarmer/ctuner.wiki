@@ -2,7 +2,7 @@
 
 A Mac version has been released.
 
-![http://ctuner.googlecode.com/svn/wiki/images/TunerMac.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/TunerMac.png)  ![https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Preferences.png](http://ctuner.googlecode.com/svn/wiki/images/Preferences.png)
+![https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/TunerMac.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/TunerMac.png)  ![https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Preferences.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Preferences.png)
 
 # Progress #
 
